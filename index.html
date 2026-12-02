@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Schibsted+Grotesk:wght@400..700&family=Noto+Serif+SC:wght@300;400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=202611130216">
+<link rel="stylesheet" href="/css/style.css?v=202612012100">
 </head>
 <body>
 
@@ -30,9 +30,10 @@
         <li><a href="#problems">02<span>Three problems</span></a></li>
         <li><a href="#concepts">03<span>The products</span></a></li>
         <li><a href="#architecture">04<span>Under the surface</span></a></li>
-        <li><a href="#skills">05<span>Know and need</span></a></li>
-        <li><a href="#roadmap">06<span>Two years</span></a></li>
-        <li><a href="#returning">07<span>Returning</span></a></li>
+        <li><a href="#modules">05<span>Two modules</span></a></li>
+        <li><a href="#skills">06<span>Know and need</span></a></li>
+        <li><a href="#roadmap">07<span>Two years</span></a></li>
+        <li><a href="#returning">08<span>Returning</span></a></li>
       </ol>
     </nav><button type="button" class="lang" id="langBtn" data-noi18n aria-label="切换到中文">中文</button></div>
   </div>
@@ -48,8 +49,8 @@
     <p class="tag">AI-native products for human connection, care, and professional support. Three proposed products, and a two-year plan to learn how to build them properly.</p>
     <div class="claims">
       <a href="#problems"><strong>I know what I want to build.</strong><small>Three problems, chapter 02</small></a>
-      <a href="#skills"><strong>I understand what I can do today.</strong><small>What I know and need, chapter 05</small></a>
-      <a href="#roadmap"><strong>And I know what I need to learn next.</strong><small>The next two years, chapter 06</small></a>
+      <a href="#skills"><strong>I understand what I can do today.</strong><small>What I know and need, chapter 06</small></a>
+      <a href="#roadmap"><strong>And I know what I need to learn next.</strong><small>The next two years, chapter 07</small></a>
     </div>
   </div>
 </section>
@@ -209,10 +210,236 @@
 </section>
 
 <!-- 05 -->
-<section class="chapter" id="skills">
+<section class="chapter" id="modules">
   <div class="wrap">
     <div class="ch-head">
       <div class="ch-num"><small>Chapter</small>05</div>
+      <div>
+        <h2>Two modules that meet people earlier</h2>
+        <p>The three products serve people who already know they want support. Two further modules would reach people sooner: one teaches the ideas everyone could use before anything goes wrong, and one helps a person who is struggling put it into words and find the right kind of help.</p>
+      </div>
+    </div>
+    <div class="body"><div class="main">
+      <ol class="flow" aria-label="How the modules connect">
+        <li data-p="lab"><small>Module 04</small><b>MindLab</b><span>Understanding, taught in school</span></li>
+        <li data-p="brg"><small>Module 05</small><b>Bridge</b><span>When someone needs help</span></li>
+        <li data-p="all"><small>Products 01 to 03</small><b>Family, Relationships, Providers</b><span>Support in depth</span></li>
+      </ol>
+
+      <article class="prob" data-p="lab">
+        <div>
+          <p class="modno">Module 04</p>
+          <h3>MindLab<small>A behavioral and social science curriculum for grades K to 9, with interactive labs, assessments and a teacher view</small></h3>
+          <p class="who"><b>Who it might serve</b>Schools and teachers from kindergarten to ninth grade, their students, and the learning platforms that serve them, where MindLab could become an additional subject.</p>
+          <p class="who"><b>Engineering focus</b>A full-stack web application: lessons, cases, experiments and assessments for students, a teacher dashboard for assigning units and following progress, APIs over a relational database, and automated tests run through CI/CD. Phase one of the roadmap.</p>
+        </div>
+        <div class="txt">
+          <p class="lead">School teaches history, geography and languages. It rarely teaches how the mind works, how people make decisions, or why the same message lands differently on different people.</p>
+          <p>Without that, children, and later adults, reach for labels: too sensitive, difficult, doesn't understand me. MindLab would turn the behavioral and social science I studied for the MCAT, together with psychology, economics and media studies, into units a teacher can assign. Each unit follows the order psychology is taught at university: core knowledge first, then cases that apply it, then a classic experiment students run themselves. Assessments run throughout, aligned to social studies and social-emotional learning standards.</p>
+          <ul class="cases">
+            <li><b>Filters and blind spots.</b> Attention, memory and confirmation bias: why two people remember the same day differently.</li>
+            <li><b>Alarms and energy bars.</b> Stress, emotion and sleep, explained as biology rather than character.</li>
+            <li><b>Masks, labels and attribution.</b> Telling the difference between who someone is and what they are going through.</li>
+            <li><b>Codes, groups and decoders.</b> How messages are encoded, framed and amplified, from family chats to social media.</li>
+            <li><b>Scarcity, incentives and cooperation.</b> Opportunity cost and trust games: why time and energy are worth choosing carefully.</li>
+          </ul>
+          <p style="margin-top:16px">AI would sit where it is safest. Teachers could use it to plan lessons, review answers and see where a class is stuck. For students under thirteen, every interaction would be scripted with no generative AI, and the product would collect as little information as possible, designed with children's privacy laws such as COPPA in mind.</p>
+          <p class="q">How do you make an abstract idea from psychology something a ten-year-old wants to try again, and show their teacher what they learned?</p>
+        </div>
+        <div class="demo demo-lab" id="labDemo" data-tab="stu" data-lens="lena" data-ans="" data-sub="0" data-band="46" data-step="k">
+          <div class="pedestal wide" style="--hue:var(--lab)">
+            <div class="win">
+              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="win-title">MindLab · Unit 1 · Filters and blind spots</span><span class="win-tag">Concept mock-up</span></div>
+              <div class="win-tabs" role="tablist"><button type="button" role="tab" data-tab="stu" aria-selected="true">Student</button><button type="button" role="tab" data-tab="tch" aria-selected="false">Teacher</button><button type="button" role="tab" data-tab="dat" aria-selected="false">Data</button></div>
+              <div class="win-body">
+                <aside class="win-l"><p class="wl-h">Units</p><ol><li class=cur><b>Filters and blind spots</b><small>Attention and memory</small></li><li><b>Alarms and energy bars</b><small>Stress, emotion and sleep</small></li><li><b>Masks, labels and attribution</b><small>People and situations</small></li><li><b>Codes, groups and decoders</b><small>Messages and media</small></li><li><b>Scarcity, incentives and cooperation</b><small>Choices and trust</small></li></ol><p class="wl-h">Class</p><p class="wl-c">Grade 5, Room 12</p></aside>
+                <div class="win-c">
+                  <section class="pane p-stu">
+                    <ol class="upath" aria-label="Unit 1 path"><li><button type="button" data-step="k" aria-pressed="true"><b>Knowledge</b><small>Core ideas</small></button></li><li><button type="button" data-step="c" aria-pressed="false"><b>Case</b><small>Apply the ideas</small></button></li><li><button type="button" data-step="e" aria-pressed="false"><b>Experiment</b><small>Run a real study</small></button></li><li><button type="button" data-step="q" aria-pressed="false"><b>Check</b><small>Formative</small></button></li><li class="quiz"><span><b>Unit quiz</b><small>Summative</small></span></li></ol>
+                    <div class="sp sp-k">
+                      <div class="gb gb-k3">
+                        <p class="lab-k">Lesson 1</p>
+                        <p class="lab-h">Where does your attention go?</p>
+                        <p class="lab-p">Your eyes and ears notice lots of things at once. Your brain cannot keep them all, so it picks a few. The things it picks are the things you remember.</p>
+                        <ul class="kid">
+                          <li><span>Your brain picks what to look at.</span><em>A scientist's word: selective attention</em></li>
+                          <li><span>Things you did not pick can slip away.</span><em>A scientist's word: encoding</em></li>
+                        </ul>
+                        <p class="src-n"><b>A true story from science.</b> <span>Scientists asked people to count how many times a ball was passed in a video. Many of them never saw a gorilla walk right through the middle!</span></p>
+                      </div>
+                      <div class="gb gb-46">
+                        <p class="lab-k">Lesson 1</p>
+                        <p class="lab-h">Selective attention</p>
+                        <p class="lab-p">Right now your eyes, ears and skin are taking in more than your brain can handle. So your brain picks what to focus on and lets the rest go. Scientists call this selective attention.</p>
+                        <table class="pl"><thead><tr><th>What happens</th><th>What scientists call it</th></tr></thead><tbody>
+                          <tr><td>Your brain picks what to focus on</td><td>Selective attention</td></tr>
+                          <tr><td>What you noticed gets saved as a memory</td><td>Encoding</td></tr>
+                          <tr><td>You miss something right in front of you</td><td>Inattentional blindness</td></tr>
+                        </tbody></table>
+                        <p class="src-n"><b>Where this comes from.</b> <span>In 1999, two psychologists asked people to count basketball passes in a video. About half of them never noticed a person in a gorilla suit walking through.</span></p>
+                      </div>
+                      <div class="gb gb-79">
+                        <p class="lab-k">Lesson 1</p>
+                        <p class="lab-h">Selective attention</p>
+                        <p class="lab-p">Your senses take in far more than your brain can handle at once. Attention is how the brain chooses what to focus on. What you never attend to is often never stored as a memory at all.</p>
+                        <dl class="terms">
+                          <dt>Selective attention</dt><dd>Focusing on some information while filtering out the rest.</dd>
+                          <dt>Encoding</dt><dd>Turning what you noticed into a memory you can recall later.</dd>
+                          <dt>Inattentional blindness</dt><dd>Missing something in plain sight because your attention is somewhere else.</dd>
+                        </dl>
+                        <p class="src-n"><b>Where this comes from.</b> <span>In a well-known 1999 study, psychologists Daniel Simons and Christopher Chabris asked people to count basketball passes in a video. About half never noticed a person in a gorilla suit walking through the scene.</span></p>
+                      </div>
+                      <div class="tutor"><p class="in-k">Guided tutor, grades 7 to 9</p><p>Stuck on a term? Ask me. I answer with a question first, and your teacher sets what I can help with.</p></div>
+                      <button type="button" class="nx" data-step="c">Next: a case</button>
+                    </div>
+                    <div class="sp sp-c">
+                      <p class="lab-k">Case</p>
+                      <p class="lab-h">Two friends, one field trip</p>
+                      <p class="lab-p">Lena and Theo spent the same afternoon at the science museum. Look through each one's eyes, then name the process at work.</p>
+                      <div class="lens"><button type="button" data-lens="lena" aria-pressed="true">Lena was hungry</button><button type="button" data-lens="theo" aria-pressed="false">Theo was worried about a test</button></div>
+                      <ul class="lab-scene"><li class="l">The café smelled like pretzels</li><li class="t">A clock above the entrance</li><li class="l">Kids eating lunch on the steps</li><li class="t">A planets poster, the topic of Friday's test</li><li class="l">A wall of candy in the gift shop</li><li class="t">The bus back was ten minutes late</li><li class="">A dinosaur skeleton in the main hall</li></ul>
+                      <p class="case-n">Both of them walked past the same dinosaur. Neither remembers it. Which term from the lesson explains why?</p>
+                      <button type="button" class="nx" data-step="e">Next: run the experiment</button>
+                    </div>
+                    <div class="sp sp-e" data-run="0">
+                      <p class="lab-k">Experiment</p>
+                      <p class="lab-h">Count the blue dots</p>
+                      <p class="lab-p">You are about to take part in a short version of a real attention study. Count how many blue dots appear. Ignore the gray ones.</p>
+                      <div class="ex-stage" aria-hidden="true"><i class="dt bl" style="left:12%;top:20%;animation-delay:0.3s"></i><i class="dt bl" style="left:55%;top:60%;animation-delay:0.9s"></i><i class="dt bl" style="left:30%;top:70%;animation-delay:1.6s"></i><i class="dt bl" style="left:78%;top:25%;animation-delay:2.3s"></i><i class="dt bl" style="left:20%;top:45%;animation-delay:3.1s"></i><i class="dt bl" style="left:65%;top:40%;animation-delay:3.8s"></i><i class="dt bl" style="left:45%;top:15%;animation-delay:4.5s"></i><i class="dt gy" style="left:40%;top:30%;animation-delay:0.6s"></i><i class="dt gy" style="left:70%;top:65%;animation-delay:1.2s"></i><i class="dt gy" style="left:15%;top:75%;animation-delay:2.0s"></i><i class="dt gy" style="left:85%;top:50%;animation-delay:2.7s"></i><i class="dt gy" style="left:50%;top:50%;animation-delay:3.4s"></i><i class="dt gy" style="left:25%;top:25%;animation-delay:4.1s"></i><i class="dt gy" style="left:60%;top:80%;animation-delay:4.8s"></i><i class="star"></i><span class="ex-go">Press start and count</span></div>
+                      <div class="ex-row"><button type="button" class="ex-start">Start</button></div>
+                      <div class="ex-q">
+                        <p class="ck-q">How many blue dots did you count?</p>
+                        <div class="ck-opts row"><button type="button" data-cnt="6">6</button><button type="button" data-cnt="7">7</button><button type="button" data-cnt="8">8</button></div>
+                        <p class="ck-q">Did you notice anything else?</p>
+                        <div class="ck-opts row"><button type="button" data-saw="y">Yes</button><button type="button" data-saw="n">No</button></div>
+                        <div class="ex-reveal"><p><b>There were seven blue dots, and a purple star crossed the screen.</b> <span>If you missed the star, that is inattentional blindness, the same effect as the gorilla study.</span></p><p class="ex-cls">Your class so far: 11 of 24 students noticed the star.</p></div>
+                      </div>
+                    </div>
+                    <div class="sp sp-q">
+                      <p class="lab-k">Check</p>
+                      <p class="ck-q">Lena remembers the pretzels but not the clock. Which idea best explains this?</p>
+                      <div class="ck-opts"><button type="button" data-ans="a">She has a bad memory</button><button type="button" data-ans="b">Selective attention: she focused on food, so the clock was never encoded</button><button type="button" data-ans="c">She is not telling the truth</button></div>
+                      <p class="ck-fb fb-b">Right. What she attended to is what got encoded.</p>
+                      <p class="ck-fb fb-x">Not quite. Go back to the lesson and look at the word “encoding.”</p>
+                      <div class="ck-row"><button type="button" class="ck-sub">Submit answer</button><span class="ck-saved">Saved. Your teacher can see this.</span></div>
+                    </div>
+                  </section>
+                  <section class="pane p-tch">
+                    <div class="assign">
+                      <div><p class="in-k">Assigned to Grade 5, Room 12</p><p class="as-t">Unit 1: Filters and blind spots</p><p class="as-m">Due Friday · Lesson, case, experiment, check and unit quiz</p></div>
+                      <span class="bs-btn lab">Assign Unit 2</span>
+                    </div>
+                    <p class="lab-h sm">Where the class is stuck</p>
+                    <table class="roster mastery"><thead><tr><th>Student</th><th>Selective attention</th><th class="flag">Encoding</th><th>Inattentional blindness</th></tr></thead><tbody><tr class="me"><td>Maya</td><td><i class="mk m"></i></td><td><i class="mk d s0"></i><i class="mk m s1"></i></td><td><i class="mk n"></i></td></tr><tr><td>Jonah</td><td><i class="mk m"></i></td><td><i class="mk m"></i></td><td><i class="mk d"></i></td></tr><tr><td>Priya</td><td><i class="mk m"></i></td><td><i class="mk d"></i></td><td><i class="mk n"></i></td></tr><tr><td>Sam</td><td><i class="mk d"></i></td><td><i class="mk n"></i></td><td><i class="mk n"></i></td></tr><tr><td>Ava</td><td><i class="mk m"></i></td><td><i class="mk m"></i></td><td><i class="mk d"></i></td></tr><tr><td>Leo</td><td><i class="mk n"></i></td><td><i class="mk n"></i></td><td><i class="mk n"></i></td></tr></tbody></table>
+                    <p class="legend-s"><span><i class="mk m"></i>Mastered</span><span><i class="mk d"></i>Developing</span><span><i class="mk n"></i>Not yet mastered</span></p>
+                    <div class="insight"><p class="in-k">AI draft for the teacher. Review before sharing.</p><p>Half the class has not yet mastered encoding. Most of them can define it but did not use it to explain the case. Before the unit quiz, one more worked case may help.</p></div>
+                  </section>
+                  <section class="pane p-dat">
+                    <p class="dat-empty">Submit an answer in the student view to see what happens underneath.</p>
+                    <div class="dat-on">
+                      <p class="dat-k">Request</p>
+                      <pre data-noi18n>POST /api/units/1/attempts
+{
+  "student": "s_maya",
+  "item": "check_1",
+  "answer": "b",
+  "correct": true
+}</pre>
+                      <p class="dat-k">Database: attempts</p>
+                      <table class="roster dat" data-noi18n><thead><tr><th>id</th><th>student</th><th>item</th><th>correct</th></tr></thead><tbody><tr><td>1041</td><td>s_jonah</td><td>check_1</td><td>true</td></tr><tr><td>1042</td><td>s_priya</td><td>check_1</td><td>false</td></tr><tr><td>1043</td><td>s_ava</td><td>check_1</td><td>true</td></tr><tr class="new"><td>1044</td><td>s_maya</td><td>check_1</td><td>true</td></tr></tbody></table>
+                      <p class="dat-k">Then</p>
+                      <p class="dat-ci"><i class="b"></i><span>Mastery of encoding recalculated for Maya</span></p>
+                    </div>
+                    <p class="dat-k">Last deploy</p>
+                    <p class="dat-ci"><i></i><span>Unit, integration and end-to-end tests passed in CI</span></p>
+                  </section>
+                </div>
+                <aside class="win-r">
+                  <p class="wl-h">Grade band</p>
+                  <div class="band"><button type="button" data-band="k3" aria-pressed="false">K–3</button><button type="button" data-band="46" aria-pressed="true">4–6</button><button type="button" data-band="79" aria-pressed="false">7–9</button></div>
+                  <dl>
+                    <dt>Standards</dt><dd>SEL: social awareness. Social studies: multiple perspectives.</dd>
+                    <dt>Assessment</dt><dd>A formative check after each lesson and a summative unit quiz</dd>
+                    <dt>AI in student view</dt><dd><span class="b-lo">None. Every interaction is scripted.</span><span class="b-hi">A guided tutor for students 13 and older, within limits the teacher sets</span></dd>
+                    <dt>AI in teacher view</dt><dd>Drafts lessons, reviews answers and summarizes where the class is stuck. The teacher approves everything.</dd>
+                    <dt>Data kept</dt><dd>Answers, time and class. No free text from students under 13.</dd>
+                  </dl>
+                </aside>
+              </div>
+            </div>
+          </div>
+          <p class="simnote">Concept mock-up. Every student and class is invented, and nothing you choose here leaves this page.</p>
+        </div>
+      </article>
+
+      <article class="prob" data-p="brg">
+        <div>
+          <p class="modno">Module 05</p>
+          <h3>Bridge<small>Structured reflection and care navigation before a first appointment</small></h3>
+          <p class="who"><b>Who it might serve</b>People preparing to see a psychiatrist, therapist or counselor for the first time, and the clinicians who meet them.</p>
+          <p class="who"><b>Engineering focus</b>An AI agent with a defined workflow, structured output and automated safety testing. Phase two of the roadmap.</p>
+        </div>
+        <div class="txt">
+          <p class="lead">Many people finally reach an appointment and cannot find the words. Time is short, they are nervous, and they leave without saying what mattered most.</p>
+          <p>Many also do not know whether they need a psychiatrist, a therapist, a marriage and family therapist, or simply better routines for now. Bridge would replace the intake questionnaire with a short guided conversation that turns scattered feelings and events into a clear account: sleep and body, pressure at school or work, conflicts with others, and where energy goes.</p>
+          <p style="margin-top:12px">It would end with a one-page summary that belongs to the person, including the three questions they most want to ask, and an explanation of which kinds of support might fit.</p>
+          <ul class="cases">
+            <li><b>No diagnosis.</b> Bridge would never name a condition. It organizes what a person says and leaves clinical judgment to clinicians.</li>
+            <li><b>Open, citable sources.</b> Structure informed by the WHO's ICD-11, public-domain screening scales such as the PHQ-9 and GAD-7, and explanations drawn from NIMH and MedlinePlus, each with its source shown.</li>
+            <li><b>Safety first.</b> If a risk of self-harm appears, the conversation stops and local crisis resources are shown at once.</li>
+            <li><b>A workflow, not a companion.</b> Defined steps and stopping points, so the agent gathers what it needs and ends, rather than becoming someone to lean on.</li>
+          </ul>
+          <p class="q">How do you build an agent that gathers information reliably and knows exactly when to stop?</p>
+        </div>
+        <div class="demo demo-brg" id="brgDemo" data-st="1">
+          <div class="demo-side">
+            <p class="demo-title">Try Bridge</p>
+            <p class="demo-sub">An invented adult preparing for a first appointment. Tap the highlighted answer to follow the script, or choose a step.</p>
+            <ol class="dsteps"><li><button type="button" data-go="1"><span class="n">1</span><b>Sleep and body</b></button></li><li><button type="button" data-go="2"><span class="n">2</span><b>Pressure</b></button></li><li><button type="button" data-go="3"><span class="n">3</span><b>Conflicts</b></button></li><li><button type="button" data-go="4"><span class="n">4</span><b>Energy</b></button></li><li><button type="button" data-go="5"><span class="n">5</span><b>Summary</b></button></li></ol>
+          </div>
+          <div class="pedestal" style="--hue:var(--brg)"><div class="phone"><div class="screen brg">
+<div class="bs-top"><span class="bs-name">Bridge</span><span class="bs-status"><i></i><span class="w w1">Step 1 of 5</span><span class="w w2">Step 2 of 5</span><span class="w w3">Step 3 of 5</span><span class="w w4">Step 4 of 5</span><span class="w w5">Stopped</span></span></div>
+<div class="bs-rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="bs-body">
+<div class="w w1 bs-turn"><div class="bs-msg"><span class="bs-who">Bridge</span><p>Let's start with sleep and your body. Over the past two weeks, how have your nights been?</p></div><p class="bs-trace"><i class="src"></i><span>Adapted from the PHQ-9, public domain</span></p><div class="bs-chips"><button type="button" class="bs-chip go" data-go="2">Hard to fall asleep, most nights</button><span class="bs-chip">Waking up too early</span><span class="bs-chip">Mostly fine</span></div></div><div class="w w2 bs-turn"><p class="bs-trace ok"><i></i><span>Your last reply passed the safety check</span></p><div class="bs-msg"><span class="bs-who">Bridge</span><p>What has been weighing on you most at work or school?</p></div><p class="bs-trace"><i class="src"></i><span>Topic area from ICD-11, WHO</span></p><div class="bs-chips"><button type="button" class="bs-chip go" data-go="3">A deadline I keep putting off</button><span class="bs-chip">Too many meetings</span><span class="bs-chip">Nothing in particular</span></div></div><div class="w w3 bs-turn"><p class="bs-trace ok"><i></i><span>Your last reply passed the safety check</span></p><div class="bs-msg"><span class="bs-who">Bridge</span><p>Has any of this shown up with people close to you?</p></div><p class="bs-trace"><i class="src"></i><span>Topic area from ICD-11, WHO</span></p><div class="bs-chips"><button type="button" class="bs-chip go" data-go="4">More arguments with my partner</button><span class="bs-chip">I've been avoiding friends</span><span class="bs-chip">Not really</span></div></div><div class="w w4 bs-turn"><p class="bs-trace ok"><i></i><span>Your last reply passed the safety check</span></p><div class="bs-msg"><span class="bs-who">Bridge</span><p>On a typical day, where does most of your energy go?</p></div><p class="bs-trace"><i class="src"></i><span>Adapted from the GAD-7, public domain</span></p><div class="bs-chips"><button type="button" class="bs-chip go" data-go="5">Getting through work, then nothing left</button><span class="bs-chip">Worrying at night</span><span class="bs-chip">It's about the same as usual</span></div></div>
+<div class="w w5 bs-sum">
+<p class="bs-sum-h">For your first appointment</p>
+<p class="bs-sum-k">What I want to say</p>
+<ul><li>Trouble falling asleep, most nights for two weeks</li><li>Putting off a work deadline and worried about it</li><li>More arguments at home, little energy after work</li></ul>
+<p class="bs-sum-k">Three questions to ask</p>
+<ol><li>Could my sleep and my stress be connected?</li><li>What kind of support fits what I've described?</li><li>What can I try before our next visit?</li></ol>
+<p class="bs-sum-k">Support that might fit</p>
+<ul><li>A doctor or psychiatrist, to talk about sleep</li><li>A therapist, for stress and the arguments at home</li></ul>
+<p class="bs-sum-src">No diagnosis. Sources: ICD-11 (WHO), PHQ-9, GAD-7, NIMH.</p>
+<p class="bs-stop"><i></i><span>Agent stopped: summary complete</span></p>
+<div class="bs-acts"><span class="bs-btn">Save as PDF</span><button type="button" class="bs-btn ghost" data-go="1">Start over</button></div>
+</div>
+<div class="bs-note w-n"><p class="bs-note-h">Noted so far</p><ul><li class="r1"><span class="lbl">Sleep and body</span><span class="v">Trouble falling asleep, most nights</span><span class="e">Not yet</span></li><li class="r2"><span class="lbl">Pressure</span><span class="v">Putting off a work deadline</span><span class="e">Not yet</span></li><li class="r3"><span class="lbl">Conflicts</span><span class="v">More arguments at home</span><span class="e">Not yet</span></li><li class="r4"><span class="lbl">Energy</span><span class="v">Little left after work</span><span class="e">Not yet</span></li></ul></div>
+</div>
+</div></div></div>
+          <div class="aside">
+            <h4>What the agent is doing</h4>
+            <ul class="ag-list">
+              <li><b>Ask.</b> <span>One question per topic, adapted from public-domain scales.</span></li>
+              <li><b>Record.</b> <span>Each answer is written to a structured field, not kept as loose chat.</span></li>
+              <li><b>Check.</b> <span>Every reply passes a safety rule before the next step. A sign of risk would stop the conversation and show crisis resources.</span></li>
+              <li><b>Stop.</b> <span>When every field is filled, the agent writes the summary and ends.</span></li>
+            </ul>
+            <p class="simnote">Proposed and simulated. No AI model is connected, the person is invented, and nothing here offers diagnosis or medical advice.</p>
+          </div>
+        </div>
+      </article>
+
+      <p class="muted modnote">Like everything on this page, Bridge and MindLab are concepts. Nothing has been built or tested with users. If someone needs more than understanding, MindLab could lead to Bridge, and Bridge could lead to the right product or professional.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="chapter" id="skills">
+  <div class="wrap">
+    <div class="ch-head">
+      <div class="ch-num"><small>Chapter</small>06</div>
       <div>
         <h2>What I know, and what I need to learn</h2>
         <p>Each product challenge sits between something I can already do and something I cannot do yet. Every row links to the phase of the roadmap where I plan to close that gap.</p>
@@ -232,11 +459,11 @@
   </div>
 </section>
 
-<!-- 06 -->
+<!-- 07 -->
 <section class="chapter" id="roadmap">
   <div class="wrap">
     <div class="ch-head">
-      <div class="ch-num"><small>Chapter</small>06</div>
+      <div class="ch-num"><small>Chapter</small>07</div>
       <div>
         <h2>The next two years</h2>
         <p>Four phases of about six months. Each pairs what I plan to study with a more demanding version of MoodOwn, and each is organized around one engineering question. The technologies are learning choices I propose, not skills I already have.</p>
@@ -250,7 +477,7 @@
         <h3>If the work holds up, a business</h3>
         <p>Over time I hope MoodOwn can become a sustainable portfolio of specialized products. That is a direction, not a claim of product-market fit. There are no customers, no revenue and no clinical results to report, so I have not invented any.</p>
         <ol class="ladder">
-          <li class="now">Unvalidated opportunity<small>All three products are here today</small></li>
+          <li class="now">Unvalidated opportunity<small>All three products and both modules are here today</small></li>
           <li>Prototype<small>Phases one to three</small></li>
           <li>Customer discovery<small>Interviews with people who might pay</small></li>
           <li>MVP<small>One product, end of phase four</small></li>
@@ -261,17 +488,19 @@
           <li><b>Family</b><span>Possible B2C and B2B2C models involving families, specialty providers and behavioral healthcare practices.</span></li>
           <li><b>Relationships</b><span>Possible consumer subscriptions for clearly nonclinical support, subscription tools for therapists, practice-level licensing, and care navigation partnerships.</span></li>
           <li><b>Providers</b><span>Possible individual professional subscriptions, employer-sponsored benefits, healthcare organization licensing and professional association partnerships. Employer funding must never mean employer access to anyone's private conversations.</span></li>
+          <li><b>MindLab</b><span>Possible licensing to schools and districts, and partnerships with K–12 learning platforms that could offer it as an added subject.</span></li>
+          <li><b>Bridge</b><span>Possible partnerships with clinics and care navigation services, with the summary always free for the person who made it.</span></li>
         </ul>
       </div>
     </div></div>
   </div>
 </section>
 
-<!-- 07 -->
+<!-- 08 -->
 <section class="chapter" id="returning">
   <div class="wrap">
     <div class="ch-head">
-      <div class="ch-num"><small>Chapter</small>07</div>
+      <div class="ch-num"><small>Chapter</small>08</div>
       <div><h2>Why I am returning to computer science</h2></div>
     </div>
     <div class="body"><div class="main">
@@ -304,6 +533,6 @@
   </div>
 </footer>
 
-<script src="/js/main.js?v=202611130216"></script>
+<script src="/js/main.js?v=202612012100"></script>
 </body>
 </html>
